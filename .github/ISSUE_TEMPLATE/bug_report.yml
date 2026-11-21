@@ -1,0 +1,45 @@
+name: Bug report
+description: Something does not work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. This issue is **public**: do not attach a
+        project file, and hide anything private in screenshots.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown in About, in the app.
+      placeholder: e.g. v1.4.0
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser
+      placeholder: e.g. Firefox 140 on Windows 11
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the Backlog view
+        2. Drag a task onto a release
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Screenshots welcome — paste them here.
+    validations:
+      required: true

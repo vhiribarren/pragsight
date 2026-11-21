@@ -1,0 +1,21 @@
+name: Feature request
+description: Something you would like Pragsight to do.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What you are trying to do
+      description: The situation, in your own words — what gets in your way today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+      description: How you imagine it, if you have an idea. Optional.
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How you manage today
+      description: Another tool, a spreadsheet, a habit… Optional.

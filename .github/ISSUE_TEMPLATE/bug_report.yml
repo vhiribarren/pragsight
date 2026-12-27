@@ -12,7 +12,7 @@ body:
     attributes:
       label: Version
       description: Shown in About, in the app.
-      placeholder: e.g. 2026.12.1
+      placeholder: e.g. 26.11.100
     validations:
       required: true
   - type: input

@@ -4,7 +4,7 @@ contact_links:
     url: https://github.com/vhiribarren/pragsight/discussions
     about: Ask the community in Discussions — issues are for problems and requests.
   - name: Documentation
-    url: https://planner.alea.net/
+    url: https://app.planner.alea.net/docs/
     about: How Pragsight works — read it first, the answer may be there.
   - name: Security problem
     url: https://github.com/vhiribarren/pragsight/security/advisories/new

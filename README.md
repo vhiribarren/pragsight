@@ -3,7 +3,7 @@
 A project management tool that keeps your data on your device.
 
 - **Use it:** [app.planner.alea.net](https://app.planner.alea.net/)
-- **Learn about it:** [planner.alea.net](https://planner.alea.net/) — features, downloads, documentation, changelog
+- **Learn about it:** [planner.alea.net](https://planner.alea.net/) — features, documentation, changelog
 
 This repository holds no source code. It is where Pragsight's users report
 problems and suggest improvements.
